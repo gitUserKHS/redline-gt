@@ -6,7 +6,9 @@ Xbox 컨트롤러로 즐기는 실사풍 오픈월드 도시 레이싱 게임입
 
 ## 실행
 
-저장소에는 실행 파일이 없으므로 먼저 빌드합니다. Visual Studio의 C++ 도구만 있으면 되고, 따로 설치할 라이브러리는 없습니다.
+[릴리스](https://github.com/gitUserKHS/redline-gt/releases/latest)에서 `RedlineGT-v1.0.0-win64.zip`을 받아 압축을 풀고 `RedlineGT.exe`를 실행하면 됩니다. 설치할 것은 없습니다. 서명하지 않은 프로그램이라 Windows가 처음 실행할 때 경고를 띄울 수 있습니다.
+
+소스에서 빌드하려면 Visual Studio의 C++ 도구만 있으면 됩니다.
 
 ```powershell
 .\build.ps1 -Run
