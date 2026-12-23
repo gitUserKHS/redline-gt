@@ -1,0 +1,56 @@
+tag 03 차고에서 A로 확정해도 차와 색이 그대로다
+reset
+pad DOWN
+pad DOWN
+pad DOWN
+expect row 차고
+pad A
+wait 1
+pad RIGHT
+wait 0.5
+pad A
+wait 0.5
+expect spec 1
+expect carnow 1
+pad DOWN
+pad RIGHT
+expect paint 9
+pad A
+expect paint 9
+tag 04 차고에서 나오면 커서가 차고에 남는다
+pad B
+wait 1
+expect scr 1
+expect row 차고
+tag 05 스틱을 비스듬히 내려도 값은 안 바뀐다
+reset
+pad A
+stick 0.68 -0.72
+expect row 차량
+expect spec 0
+stick -0.66 -0.74
+expect env 0
+stick 0.70 -0.71
+expect laps 1
+tag 06 십자키가 대각선으로 눌려도 값은 안 바뀐다
+reset
+pad A
+diag DOWN RIGHT
+expect row 차량
+expect spec 0
+tag 15 빠르게 이어서 눌러도 입력이 빠지지 않는다
+reset
+pad DOWN
+pad DOWN
+pad DOWN
+pad A
+wait 1
+fast RIGHT
+fast DOWN
+fast RIGHT
+wait 1
+expect spec 1
+expect carnow 1
+expect row 차체 색상
+expect paint 9
+sum

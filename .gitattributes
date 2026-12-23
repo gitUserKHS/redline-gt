@@ -1,0 +1,6 @@
+# 줄바꿈을 바꾸지 않는다 (셰이더 캐시 이름이 파일 내용으로 정해지고, ps1 은 BOM 을 유지해야 한다)
+* -text
+*.rmsh binary
+*.rtx binary
+*.hlsl linguist-language=HLSL
+*.hlsli linguist-language=HLSL

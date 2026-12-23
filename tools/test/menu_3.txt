@@ -1,0 +1,69 @@
+tag 07 마우스로 이름을 클릭하면 줄만 선택된다
+reset
+click 빠른 0.3
+expect scr 2
+click 차량 0.2
+expect row 차량
+expect spec 0
+click 상대 0.3
+expect row 상대
+expect rivals 2
+tag 08 마우스로 화살표를 누르면 그 방향으로 한 칸
+click 상대 0.97
+expect rivals 3
+click 상대 0.63
+expect rivals 2
+click 난이도 0.97
+expect diff 2
+tag 09 마우스로 메인 메뉴 각 항목
+reset
+click 시즌 0.3
+expect scr 5
+key 27
+click 기록 0.3
+expect scr 6
+key 27
+expect row 기록
+click 설정 0.3
+expect scr 7
+key 27
+expect row 설정
+tag 10 패드를 쓰는 중에 마우스가 살짝 흔들려도 커서가 안 움직인다
+reset
+point 설정 0.4
+expect row 설정
+pad UP
+pad UP
+expect row 차고
+mouse 8 3
+expect row 차고
+mouse -8 0
+expect row 차고
+tag 11 키보드를 쓰는 중에도 마찬가지
+reset
+point 기록 0.4
+key 38
+key 38
+expect row 타임 어택
+mouse 8 3
+expect row 타임 어택
+tag 16 날씨를 빠르게 여러 칸 넘기고 바로 출발
+reset
+pad A
+fast DOWN
+fast DOWN
+fast RIGHT
+fast RIGHT
+fast RIGHT
+expect env 3
+wait 1
+expect envnow 3
+fast RIGHT
+fast UP
+fast UP
+fast A
+wait 1.5
+expect scr 9
+expect env 4
+expect envnow 4
+sum

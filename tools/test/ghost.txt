@@ -1,0 +1,7 @@
+drive 1
+skill 0.9
+realsave 1
+trial
+wait 92
+ghost
+realsave 0

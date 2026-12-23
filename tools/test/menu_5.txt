@@ -1,0 +1,128 @@
+tag 21 메인 메뉴 첫 줄은 오픈월드이고 A를 누르면 도시로 들어간다
+reset
+expect city 1
+pad UP
+expect row 오픈월드
+pad A
+wait 1.5
+expect scr 9
+expect mode 3
+expect city 1
+tag 22 지도: 열고 이벤트를 고르고 길안내를 켠다
+pad VIEW
+wait 0.4
+expect scr 14
+pad RB
+wait 0.2
+expect mapsel 0
+pad RB
+wait 0.2
+expect mapsel 1
+pad A
+wait 0.2
+expect way 1
+pad B
+wait 0.4
+expect scr 9
+expect paused 0
+tag 23 일시정지에서 설정과 지도를 다녀와도 제자리
+pad MENU
+wait 0.4
+expect scr 10
+expect row 계속하기
+pad DOWN
+expect row 지도
+pad A
+wait 0.3
+expect scr 14
+pad B
+wait 0.3
+expect scr 10
+expect row 지도
+pad B
+wait 0.3
+expect scr 9
+tag 24 자유 주행에서 차고로 갔다가 튜닝하고 돌아온다
+credits 6000
+pad MENU
+wait 0.4
+pad DOWN
+pad DOWN
+pad DOWN
+expect row 차고
+pad A
+wait 1.5
+expect scr 3
+expect phase 2
+pad RIGHT
+wait 0.5
+expect spec 1
+row 튜닝
+pad A
+wait 0.3
+expect scr 16
+pad A
+wait 0.2
+expect tune 1
+expect credits 3500
+pad A
+wait 0.2
+expect tune 1
+pad B
+wait 0.3
+expect scr 3
+expect row 튜닝
+pad B
+wait 2
+expect scr 9
+expect mode 3
+expect carnow 1
+tag 25 이벤트 카드: 열고 난이도를 바꾸고 출발, 그만두면 도시로
+way 0
+tpev 0
+wait 1
+pad X
+wait 0.5
+expect scr 15
+expect row 출발
+pad DOWN
+expect row 난이도
+pad RIGHT
+expect diff 2
+pad B
+wait 0.4
+expect scr 9
+pad UP
+wait 0.4
+expect scr 15
+pad A
+wait 1.5
+expect mode 4
+wait 12
+pad MENU
+wait 0.4
+expect scr 10
+row 이벤트
+pad A
+wait 1.5
+expect mode 3
+expect scr 9
+tag 26 메인 메뉴로 나갔다가 빠른 레이스는 서킷에서 열린다
+pad MENU
+wait 0.4
+row 메인
+pad A
+wait 1.5
+expect scr 1
+expect city 1
+row 빠른
+pad A
+wait 1
+expect scr 2
+expect city 0
+pad A
+wait 1.5
+expect scr 9
+expect mode 0
+expect city 0
+sum

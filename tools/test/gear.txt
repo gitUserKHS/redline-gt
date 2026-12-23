@@ -1,0 +1,90 @@
+tag 수동: B 올리기 X 내리기
+reset
+manual 1
+race
+wait 12
+expect gear 1
+speed 90 2
+rt 1
+pad B
+expect gear 3
+fast B
+fast B
+wait 0.3
+expect gear 5
+rt 0
+tag 수동: 급제동 중 연달아 내리기
+speed 200 6
+lt 1
+fast X
+fast X
+fast X
+wait 1.6
+expect gear 3
+lt 0
+tag 수동: 스로틀을 밟은 채 과회전 저단은 거절
+speed 160 4
+rt 1
+pad X
+pad X
+wait 0.2
+expect gear 3
+rt 0
+tag 정지하면 1단, 멈춰서 X 로 후진, B 로 복귀
+speed 20 4
+lt 1
+wait 3
+expect gear 1
+wait 1
+expect banner 후진하려면 기어를 내리세요
+lt 0
+pad X
+wait 0.3
+expect gear -1
+pad B
+wait 0.3
+expect gear 1
+tag RB LB 로 바꾸면 카메라와 서로 바뀐다
+padshift 1
+speed 90 2
+pad RB
+expect gear 3
+expect cam 0
+pad LB
+wait 0.2
+expect gear 2
+pad B
+expect cam 1
+expect gear 2
+padshift 0
+pad RB
+expect cam 2
+tag 자동 변속에서는 B X 가 단을 바꾸지 않는다
+manual 0
+speed 100 3
+pad X
+expect gear 3
+tag 키보드 E Q
+manual 1
+speed 90 2
+key 69
+expect gear 3
+key 81
+wait 0.3
+expect gear 2
+tag 설정 메뉴에서 변속 버튼
+reset
+pad UP
+pad UP
+pad UP
+pad A
+pad RB
+pad DOWN
+pad DOWN
+pad DOWN
+expect row 변속 버튼
+pad A
+expect padshift 1
+pad A
+expect padshift 0
+sum

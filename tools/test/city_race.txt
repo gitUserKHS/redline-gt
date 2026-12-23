@@ -1,0 +1,8 @@
+roam
+event 6
+drive 1
+wait 75
+run 1
+shot build/cap/ev6.png
+wait 75
+table

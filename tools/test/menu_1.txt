@@ -1,0 +1,72 @@
+tag 01 차를 고르고 A로 확정하면 고른 차가 그대로여야 한다
+reset
+pad A
+pad DOWN
+expect row 차량
+pad RIGHT
+expect spec 1
+pad A
+expect spec 1
+key 13
+expect spec 1
+tag 02 고른 차와 날씨로 출발한다
+reset
+pad A
+pad DOWN
+pad RIGHT
+pad RIGHT
+wait 0.4
+pad DOWN
+pad RIGHT
+pad RIGHT
+wait 0.6
+expect env 2
+expect envnow 2
+pad UP
+pad UP
+expect row 출발
+pad A
+wait 1.5
+expect scr 9
+expect carnow 2
+expect envnow 2
+tag 14 설정: 탭과 켜기/끄기, 음량
+reset
+key 38
+key 38
+key 38
+expect row 설정
+pad A
+pad RB
+expect tab 1
+pad UP
+expect row 조작법 보기
+pad A
+expect scr 8
+pad B
+expect scr 7
+expect tab 1
+expect row 조작법 보기
+pad RB
+expect tab 2
+expect row ABS
+pad A
+expect abs 0
+pad A
+expect abs 1
+click ABS 0.2
+expect abs 0
+pad RB
+pad UP
+expect row 음악
+pad A
+expect mus 55
+pad RIGHT
+expect mus 60
+click 음악 0.2
+expect mus 60
+click 음악 0.757
+expect mus 50
+click 음악 0.885
+expect mus 100
+sum

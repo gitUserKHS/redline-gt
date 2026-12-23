@@ -1,0 +1,13 @@
+roam
+wait 1
+wait 1
+way 3
+drive 5
+wait 22
+drivelog
+wait 22
+drivelog
+wait 22
+drivelog
+run 1
+shot build/cap/d1.png

@@ -1,0 +1,15 @@
+diff 0
+drive 3
+skill 0.86
+trial
+wait 100
+run 0.2
+stat drive3
+table
+shot build/shots/y_h.jpg
+spec 2
+trial
+wait 100
+run 0.2
+stat nova3
+table

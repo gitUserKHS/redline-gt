@@ -1,0 +1,96 @@
+laps 0
+diff 2
+drive 1
+env 0
+spec 0
+rivals 0
+race
+wait 9
+run 0.3
+env 1
+spec 1
+rivals 1
+race
+wait 9
+run 0.3
+env 2
+spec 2
+rivals 2
+race
+wait 9
+run 0.3
+env 3
+spec 0
+rivals 3
+race
+wait 9
+run 0.3
+env 4
+spec 1
+rivals 0
+race
+wait 9
+run 0.3
+mem loop4
+env 0
+spec 2
+rivals 1
+race
+wait 9
+run 0.3
+env 1
+spec 0
+rivals 2
+race
+wait 9
+run 0.3
+env 2
+spec 1
+rivals 3
+race
+wait 9
+run 0.3
+env 3
+spec 2
+rivals 0
+race
+wait 9
+run 0.3
+env 4
+spec 0
+rivals 1
+race
+wait 9
+run 0.3
+mem loop9
+env 0
+spec 1
+rivals 2
+race
+wait 9
+run 0.3
+env 1
+spec 2
+rivals 3
+race
+wait 9
+run 0.3
+env 2
+spec 0
+rivals 0
+race
+wait 9
+run 0.3
+env 3
+spec 1
+rivals 1
+race
+wait 9
+run 0.3
+env 4
+spec 2
+rivals 2
+race
+wait 9
+run 0.3
+mem loop14

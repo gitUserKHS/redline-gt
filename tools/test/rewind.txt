@@ -1,0 +1,24 @@
+diff 1
+drive 1
+laps 0
+race
+wait 24
+run 0.2
+stat before
+hold Y
+run 2.0
+stat rewinding
+shot build/shots/x_1.jpg
+run 1.5
+hold none
+run 1.0
+stat after
+shot build/shots/x_2.jpg
+hold LB
+run 1
+shot build/shots/x_3.jpg
+hold none
+press VIEW
+run 1
+shot build/shots/x_4.jpg
+stat reset

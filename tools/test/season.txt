@@ -1,0 +1,26 @@
+diff 1
+drive 1
+season
+wait 2
+run 0.5
+wait 2
+wait 262
+run 1
+stat s1
+table
+shot build/shots/w_1.jpg
+press A
+wait 2
+run 1
+shot build/shots/w_2.jpg
+press A
+wait 6
+stat r2
+env 0
+spec 0
+laps 0
+race
+wait 20
+run 0.3
+stat before
+shot build/shots/w_3.jpg
